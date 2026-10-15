@@ -4,7 +4,7 @@ O design faz parte do processo de construção do sistema de estoque do SESI Lab
 
 ## Ferramentas
 
-**A escolha da ferramenta é livre.** Podem ser utilizados **Figma, Penpot ou outro recurso** adequado ao trabalho, desde que os materiais sejam compartilháveis e revisáveis.
+**A escolha da ferramenta é livre.** Podem ser utilizados **Figma, Penpot, Google Stitch ou outro recurso** adequado ao trabalho, desde que os materiais sejam compartilháveis e revisáveis.
 
 ## Fluxo de prototipação
 
