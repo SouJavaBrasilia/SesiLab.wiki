@@ -1,9 +1,9 @@
-# SouJava Junior — Documentação Técnica
+# SouJava Junior — Wiki técnica
 
-Bem-vindo à Wiki do projeto SESI Lab!
+O objetivo central é **desenvolver os juniores**, com projetos reais, mentoria e colaboração.
 
-Esta Wiki reúne decisões arquiteturais,
-orientações técnicas e registros das reuniões.
+- [[Arquitetura]]
+- [[Design-System-e-Storybook]] (proposta em avaliação)
+- [[Reuniao-2026-10-13]]
 
-O principal objetivo do projeto é promover
-o crescimento técnico e profissional dos juniores.
+[README principal](https://github.com/SouJavaBrasilia/SesiLab)
