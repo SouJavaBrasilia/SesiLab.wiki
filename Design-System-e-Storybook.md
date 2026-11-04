@@ -6,7 +6,7 @@ Foi sugerido definir uma base visual consistente — tipografia, cores, espaçam
 
 ## Prototipação
 
-Os voluntários podem escolher **Figma, Penpot ou outra ferramenta**, desde que os artefatos sejam compartilháveis e revisáveis.
+O **Penpot** é a ferramenta adotada para os protótipos do projeto. Consulte o [guia de design](Design-e-Componentes) para colaborar e compartilhar as entregas.
 
 ## Caminho sugerido
 

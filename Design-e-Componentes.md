@@ -4,7 +4,7 @@ O design faz parte do processo de construção do sistema de estoque do SESI Lab
 
 ## Ferramentas
 
-**A escolha da ferramenta é livre.** Podem ser utilizados **Figma, Penpot, Google Stitch ou outro recurso** adequado ao trabalho, desde que os materiais sejam compartilháveis e revisáveis.
+O **Penpot** é a ferramenta adotada para prototipação colaborativa. Consulte a equipe de design para obter acesso ao espaço compartilhado. A referência de trabalho é o [guia de design do repositório](https://github.com/SouJavaBrasilia/SesiLab/blob/main/docs/DESIGN-SYSTEM.md).
 
 ## Fluxo de prototipação
 
@@ -24,4 +24,6 @@ Ao longo do desenvolvimento, vale buscar consistência em **tipografia, cores, e
 
 Registre o link do protótipo na issue correspondente e indique quais telas ou fluxos estão contemplados. As revisões são momentos de troca de conhecimento e mentoria.
 
-[← Índice da documentação](README.md)
+Compartilhe o link do protótipo navegável, confirme que os revisores têm acesso e registre pendências e decisões na Issue. A equipe discutiu identificar versões no histórico do Penpot pelo número da Issue; confirme com a frente de design como fazer isso. Não presuma que um link compartilhado represente uma versão histórica imutável.
+
+[← Início da Wiki](Home)

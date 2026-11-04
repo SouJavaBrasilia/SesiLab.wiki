@@ -28,4 +28,4 @@ O escopo inicial contempla acesso de usuários, catálogo de itens, movimentaç�
 
 A arquitetura deve apoiar a entrega do sistema e, principalmente, **o crescimento técnico dos participantes**.
 
-[← Índice da documentação](README.md)
+[← Início da Wiki](Home)

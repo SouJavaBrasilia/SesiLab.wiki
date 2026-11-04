@@ -6,9 +6,17 @@ Bem-vindo à Wiki do **Sistema de Gestão de Estoque do Espaço Maker do SESI La
 
 ## Comece por aqui
 
-- [Arquitetura](Arquitetura) — organização técnica e princípios de modularidade.
-- [Design e componentes](Design-e-Componentes) — prototipação e consistência visual.
-- [Reunião de 13/10/2026](Reuniao-2026-10-13) — decisões e próximos passos comunicados ao time.
+1. Leia o [README do projeto](https://github.com/SouJavaBrasilia/SesiLab#readme) para entender o produto e as frentes de trabalho.
+2. Consulte o [índice da documentação](https://github.com/SouJavaBrasilia/SesiLab/blob/main/docs/README.md) e as [histórias de usuário](https://github.com/SouJavaBrasilia/SesiLab/blob/main/docs/HISTORIA-DE-USUARIO.md). Confirme com a equipe de requisitos o status das regras antes de implementá-las.
+3. Encontre atividades nas [Issues](https://github.com/SouJavaBrasilia/SesiLab/issues) e acompanhe seu andamento no [Kanban](https://github.com/orgs/SouJavaBrasilia/projects/1).
+4. Escolha uma atividade compatível com seu interesse e converse com a equipe na Issue antes de começar.
+
+## Referências da Wiki
+
+- [Arquitetura](Arquitetura) — diretrizes técnicas do projeto.
+- [Design e componentes](Design-e-Componentes) — Penpot, protótipos e colaboração.
+- [Design System e Storybook](Design-System-e-Storybook) — proposta em avaliação.
+- [Reunião de 13/10/2026](Reuniao-2026-10-13) — registro histórico; consulte as Issues e o Kanban para o andamento atual.
 
 ## Acompanhe e participe
 
@@ -17,3 +25,5 @@ Bem-vindo à Wiki do **Sistema de Gestão de Estoque do Espaço Maker do SESI La
 - [Kanban](https://github.com/orgs/SouJavaBrasilia/projects/1)
 
 **Participação voluntária.** O projeto é um ambiente de aprendizado e construção colaborativa.
+
+Para pedir ajuda, compartilhe o objetivo, a Issue ou referência consultada, suas tentativas e a dúvida. Mentoria e revisão fazem parte do processo.
