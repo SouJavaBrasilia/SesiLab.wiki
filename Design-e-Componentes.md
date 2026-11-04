@@ -28,4 +28,6 @@ Registre o link do protótipo na issue correspondente e indique quais telas ou f
 
 Compartilhe o link do protótipo navegável, confirme que os revisores têm acesso e registre pendências e decisões na Issue. A equipe discutiu identificar versões no histórico do Penpot pelo número da Issue; confirme com a frente de design como fazer isso. Não presuma que um link compartilhado represente uma versão histórica imutável.
 
+Ao registrar sua contribuição na Issue, use **STAR**: descreva a situação, a tarefa, as ações realizadas e o resultado, incluindo o link do protótipo e as pendências de validação.
+
 [← Início da Wiki](Home)

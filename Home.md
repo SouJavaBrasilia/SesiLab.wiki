@@ -27,3 +27,9 @@ Bem-vindo à Wiki do **Sistema de Gestão de Estoque do Espaço Maker do SESI La
 **Participação voluntária.** O projeto é um ambiente de aprendizado e construção colaborativa.
 
 Para pedir ajuda, compartilhe o objetivo, a Issue ou referência consultada, suas tentativas e a dúvida. Mentoria e revisão fazem parte do processo.
+
+## Registre sua contribuição com STAR
+
+Ao registrar seu trabalho na Issue, descreva a **Situação** (contexto ou problema), a **Tarefa** (objetivo assumido), a **Ação** (o que você fez) e o **Resultado** (entrega ou aprendizado). Inclua links para evidências e indique o que ainda está pendente ou em validação. Use detalhes proporcionais à contribuição e relate apenas o que aconteceu.
+
+Para horas e certificação, confirme com a equipe o procedimento e o formulário disponíveis.
