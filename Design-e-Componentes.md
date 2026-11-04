@@ -8,6 +8,8 @@ O **Penpot** é a ferramenta adotada para prototipação colaborativa. Consulte 
 
 ## Fluxo de prototipação
 
+No arquivo compartilhado do Penpot, mantenha as telas do sistema em uma única página, para construir os fluxos em conjunto. A página de componentes permanece separada e reúne os elementos reutilizáveis.
+
 1. Compreender os perfis de usuário e suas necessidades.
 2. Desenhar jornadas e wireframes dos fluxos prioritários.
 3. Prototipar login, navegação, dashboard, itens e movimentações.
