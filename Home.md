@@ -32,4 +32,22 @@ Para pedir ajuda, compartilhe o objetivo, a Issue ou referência consultada, sua
 
 Ao registrar seu trabalho na Issue, descreva a **Situação** (contexto ou problema), a **Tarefa** (objetivo assumido), a **Ação** (o que você fez) e o **Resultado** (entrega ou aprendizado). Inclua links para evidências e indique o que ainda está pendente ou em validação. Use detalhes proporcionais à contribuição e relate apenas o que aconteceu.
 
-Para que possa ser gerado certificado da participação no projeto, é necessário o preenchimento do formulário [Registro de Atividades - Fábrica de Software SouJava Junior](https://docs.google.com/forms/d/e/1FAIpQLSdKk2DOQpRWBjC7_u9PM4xtsB-n_VHXS4dQsttBZiZj3N4bpA/viewform) para que sejam computadas as horas e as tarefas realizadas.
+Para que possa ser gerado certificado da participação no projeto, é necessário o preenchimento do formulário [Registro de Atividades - Fábrica de Software SouJava Junior](https://docs.google.com/forms/d/e/1FAIpQLSdKk2DOQpRWBjC7_u9PM4xtsB-n_VHXS4dQsttBZiZj3N4bpA/viewform) para que sejam computadas as horas e as tarefas realizadas, a partir disso será emitido relatório com os registros verificados pelos revisores.
+
+É importante destacar que não é somente para Juniors, mas também para todas estas posições/atividades:
+
+## Categorias de atividade
+
+1. Desenvolvimento
+2. Revisão de código
+3. Mentoria e orientação
+4. Organização de eventos
+5. Levantamento de requisitos
+6. UX / Design
+7. Gestão de produto (PO)
+8. Infra, repositório e CI/CD
+9. Documentação
+10. Divulgação e comunicação
+11. Facilitação e decisões técnicas
+
+Sendo assim, a carreira profissional tem sempre um passo adiante e aqui podem ser posto em prática e assim contribui com o grupo ao mesmo tempo que desenvolve habilidades.
