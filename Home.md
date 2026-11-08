@@ -32,4 +32,4 @@ Para pedir ajuda, compartilhe o objetivo, a Issue ou referência consultada, sua
 
 Ao registrar seu trabalho na Issue, descreva a **Situação** (contexto ou problema), a **Tarefa** (objetivo assumido), a **Ação** (o que você fez) e o **Resultado** (entrega ou aprendizado). Inclua links para evidências e indique o que ainda está pendente ou em validação. Use detalhes proporcionais à contribuição e relate apenas o que aconteceu.
 
-Para horas e certificação, confirme com a equipe o procedimento e o formulário disponíveis.
+Para que possa ser gerado certificado da participação no projeto, é necessário o preenchimento do formulário [Registro de Atividades - Fábrica de Software SouJava Junior](https://docs.google.com/forms/d/e/1FAIpQLSdKk2DOQpRWBjC7_u9PM4xtsB-n_VHXS4dQsttBZiZj3N4bpA/viewform) para que sejam computadas as horas e as tarefas realizadas.
